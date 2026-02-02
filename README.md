@@ -18,9 +18,9 @@ I chose **SHA-256** (Secure Hash Algorithm 256-bit) because it is collision-resi
 
 ## 💻 How to Use
 1. **Clone the repository:**
-   `git clone https://github.com/hackherMind-Pixel/sentinel-fim.git`
+   `git clone https://github.com/hackherMind-Pixel/File_Integrity_Monitor.git`
 2. **Navigate to the directory:**
-   `cd sentinel-fim`
+   `cd File_Integrity_Monitor`
 3. **Run the tool:**
    `python3 sentinel.py`
 4. **Test the Alert:**
